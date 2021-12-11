@@ -1,3 +1,6 @@
+### Show all the options on docker container command
+> docker container --help
+
 ### List the containers running [including stopped ones)
 > docker container ls [-a]
 
