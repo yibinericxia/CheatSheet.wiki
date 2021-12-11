@@ -1,5 +1,5 @@
 ### Docker
-* [build](docker-build)
+* [image](docker-image)
 * [run](docker-run)
 
 ### Kubernetes
