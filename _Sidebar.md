@@ -1,3 +1,5 @@
 ### Docker
+build
+run
 
 ### Kubernetes
