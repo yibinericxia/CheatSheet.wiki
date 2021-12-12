@@ -2,7 +2,7 @@
 > docker build -t image-name:version
 
 ### Retag the image
-> docker tag image-name:version [repo/]new-image-name:version
+> docker tag image-name:version [repo-name/]new-image-name:version
 
 ### List all images stored locally
 > docker image ls
