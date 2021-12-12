@@ -10,7 +10,7 @@
 ### Stop a running container
 > docker [container] stop container-name
 
-### Restart a running container
+### Restart a stopped container
 > docker [container] restart container-name
 
 ### Delete a stopped [or running] container
