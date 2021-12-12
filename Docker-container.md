@@ -10,6 +10,9 @@
 ### Stop a running container
 > docker [container] stop container-name
 
+### Restart a running container
+> docker [container] restart container-name
+
 ### Delete a stopped [or running] container
 > docker [container] rm [-f] container-name
 
