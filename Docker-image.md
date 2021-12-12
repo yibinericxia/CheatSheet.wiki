@@ -4,6 +4,9 @@
 ### List all images stored locally
 > docker image ls
 
+### Show the image history
+> docker image history image-name:version
+
 ### Delete an image stored locally
 > docker image rm image-name:version
 
