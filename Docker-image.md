@@ -14,10 +14,10 @@
 > docker image inspect image-name:version
 
 ### Check image content by running an interactive shell container
-> docker run -it image-name:version sh
+> docker run -it image-name:version sh[|bash]
 
 ### Delete an image stored locally
-> docker image rm image-name:version
+> docker image rm image-name:version[|image-id]
 
 ### Pull an image from a registry
 > docker pull repo-name/image-name:version
