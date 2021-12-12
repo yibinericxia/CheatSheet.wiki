@@ -7,6 +7,9 @@
 ### Show the image history
 > docker image history image-name:version
 
+### Check image content by running an interactive shell container
+> docker run -it image-name:version sh
+
 ### Delete an image stored locally
 > docker image rm image-name:version
 
