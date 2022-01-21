@@ -6,7 +6,7 @@
 * [commands](maven-commands)
 
 ### Docker
-* [general](docker-general-info)
+* [general info](docker-general-info)
 * [image](docker-image)
 * [container](docker-container)
 * [registry](docker-registry)
