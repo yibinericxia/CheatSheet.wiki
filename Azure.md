@@ -19,7 +19,7 @@ List the active cloud account info
 > az account list
 
 Subscribe if needed
-> az account set --subscription/-s <id> (id can be found in the result of "az account list")
+> az account set --subscription/-s id (id can be found in the result of "az account list")
 
 Show Kubernetes cluster info, such as service name & resource group
 > az aks list [-o table]
