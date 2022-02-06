@@ -12,6 +12,9 @@ Get pods within one namespace
 Get deployment info within one namespace
 > kubectl get deploy --namespace/-n NamespaceName
 
+Get endpoints within one namespace
+> kubectl get endpoints --namespace/-n NamespaceName
+
 Get ingresses within one namespace
 > kubectl get ingresses --namespace/-n NamespaceName
 
