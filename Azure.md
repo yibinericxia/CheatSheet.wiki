@@ -30,3 +30,5 @@ Get credentials to access Kubernetes cluster/service
 List node pools in the Kubernetes cluster
 > az aks nodepool list --cluster-name ClusterName --resource-group ResourceGroupName
 
+### Reference
+https://docs.microsoft.com/en-us/cli/azure/reference-index?view=azure-cli-latest
