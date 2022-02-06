@@ -1,0 +1,22 @@
+### Kubernetes Command-line Tool (kubectl)
+
+Get namespaces
+> kubectl get namespaces
+
+Get all the cluster info within one namespace
+> kubectl get all --namespace/-n NamespaceName
+
+Get pods within one namespace
+> kubectl get pods --namespace/-n NamespaceName
+
+Get deployment info within one namespace
+> kubectl get deploy --namespace/-n NamespaceName
+
+Get ingresses within one namespace
+> kubectl get ingresses --namespace/-n NamespaceName
+
+Get container logs within one namespace
+> kubectl logs PodName [-c ContainerName] --namespace/-n NamespaceName
+
+Forward one/more local port to a pod
+> kubectl port-forward PodName local_port:remote_port --namespace/-n NamespaceName
