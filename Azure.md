@@ -24,8 +24,8 @@ Subscribe if needed
 Show Kubernetes cluster info, such as service name & resource group
 > az aks list [-o table]
 
-Get credentials to access Kubernetes cluster
-> az aks get-credentials --name/-n ServiceName --resource-group/-g ResourceGroupName
+Get credentials to access Kubernetes cluster/service
+> az aks get-credentials --name/-n ClusterName --resource-group/-g ResourceGroupName
 
 List node pools in the Kubernetes cluster
 > az aks nodepool list --cluster-name ClusterName --resource-group ResourceGroupName
