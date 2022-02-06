@@ -1,5 +1,12 @@
 ### nc (netcat): network connection via TCP/UDP
 
+Check server
+```
+nc yahoo.com 80
+GET / HTTP/1.1
+(carriage return)
+(carriage return)
+```
 Port scan
 ```
 nc -z sentiworks.com 20-80
