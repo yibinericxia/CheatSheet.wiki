@@ -1,5 +1,6 @@
 ### Commands
 * [curl](curl)
+* [nc](nc)
 
 ### Maven
 * [project](maven-project)
