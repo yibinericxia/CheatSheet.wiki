@@ -21,5 +21,5 @@ Get ingresses within one namespace
 Get container logs within one namespace
 > kubectl logs PodName [-c ContainerName] --namespace/-n NamespaceName
 
-Forward one/more local port to a pod
+Forward one/more local port to a pod to access applications in a cluster
 > kubectl port-forward PodName local_port:remote_port --namespace/-n NamespaceName
