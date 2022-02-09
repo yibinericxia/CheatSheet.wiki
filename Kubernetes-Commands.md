@@ -23,3 +23,6 @@ Get container logs within one namespace
 
 Forward one/more local port to a pod to access applications in a cluster
 > kubectl port-forward PodName local_port:remote_port --namespace/-n NamespaceName
+
+Get a Bash shell to a running container
+> kubectl exec -it [-c ContainerName] PodName -namespace/-n NamespaceName -- /bin/bash
