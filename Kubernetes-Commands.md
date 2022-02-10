@@ -1,19 +1,22 @@
 ### Kubernetes Command-line Tool (kubectl)
 
-Get namespaces
-> kubectl get namespaces
+Get namespaces (in json format)
+> kubectl get namespaces [-o json]
 
-Get all the cluster info within one namespace
-> kubectl get all --namespace/-n NamespaceName
+Get all the cluster info within one namespace (with more details)
+> kubectl get all --namespace/-n NamespaceName [-o wide]
 
-Get pods within one namespace
-> kubectl get pods --namespace/-n NamespaceName
+Get pods within one namespace (with labels)
+> kubectl get pods --namespace/-n NamespaceName [--show-labels]
 
-Get deployment info within one namespace
-> kubectl get deploy --namespace/-n NamespaceName
+Get all (or one) deployment info within one namespace
+> kubectl get deployment --namespace/-n NamespaceName [DeploymentName]
 
 Get endpoints within one namespace
 > kubectl get endpoints --namespace/-n NamespaceName
+
+Get services within one namespace (sorted by timestamp)
+> kubectl get services --namespace/-n NamespaceName [--sort-by=.metadata.creationTimestamp]
 
 Get ingresses within one namespace
 > kubectl get ingresses --namespace/-n NamespaceName
