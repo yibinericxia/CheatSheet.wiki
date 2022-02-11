@@ -3,7 +3,7 @@
 Get namespaces (in json format)
 > kubectl get namespaces [-o json]
 
-Get all the cluster info within one namespace (with more details)
+Get all the cluster info within one namespace (with more details, such as container, image, etc.)
 > kubectl get all --namespace/-n NamespaceName [-o wide]
 
 Get pods within one namespace (with labels)
