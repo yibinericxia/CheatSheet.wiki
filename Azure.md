@@ -9,8 +9,8 @@ List all cloud names with the state of activeness and profile
 Set/Switch a cloud to be active
 > az cloud set --name/-n CloudName
 
-Login the active cloud
-> az login
+Login the active cloud (limited to the resource scope)
+> az login [-scope ScopeName]
 
 Show the active cloud account info
 > az account show
@@ -18,13 +18,13 @@ Show the active cloud account info
 List the active cloud account info
 > az account list
 
-Subscribe if needed
-> az account set --subscription/-s id (id can be found in the result of "az account list")
+If needed, subscribe with the id which can be found in the result from "az account list"
+> az account set --subscription/-s id
 
-Show Kubernetes cluster info, such as service name & resource group
+Show Kubernetes cluster info, such as cluster name & resource group
 > az aks list [-o table]
 
-Get credentials to access Kubernetes cluster/service
+Get credentials to access Kubernetes cluster/service using the cluster name & resource group from "az aks listt -o table"
 > az aks get-credentials --name/-n ClusterName --resource-group/-g ResourceGroupName
 
 List node pools in the Kubernetes cluster
