@@ -1,0 +1,55 @@
+### List, edit (local or global) configuration
+```
+git config --list
+git config --edit [--local/--global]
+```
+
+### List all branches
+```
+git branch
+```
+
+### Clone a project from GitHub
+```
+git clone git@github.com:org-name/repo-name.git
+```
+
+### Create a new branch from the default current (or another) branch and switch to it. Check out a file
+```
+git checkout -b new-branch-name [another-branch-name]
+git checkout path/to/the/file1 path/to/the/file2 
+```
+
+### Commit some or all changes
+```
+git add path/to/the/file1 path/to/the/file2 
+git commit -m "commit-message"
+```
+Use the following one for all
+```
+git commit -a -m "commit-message"
+```
+
+### Show the difference between current un-committed (from the staged or check for whitespace)
+```
+git diff [--staged] [--check]
+```
+
+### Keep the change without commit and switch to another branch. List all stashed changes.
+```
+git stash [-save message]
+git stash list
+```
+
+### Fetch, merge branches
+```
+git fetch branch-name
+git merge
+```
+
+### Reset the current local branch to be same to the remote branch
+```
+git fetch origin
+git reset --hard [origin/branch-name]
+```
+
