@@ -1,4 +1,5 @@
 ### Commands
+* [git](git)
 * [curl](curl)
 * [nc](nc)
 
