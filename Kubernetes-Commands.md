@@ -1,31 +1,31 @@
 ### Kubernetes Command-line Tool (kubectl)
 
 Get namespaces (or a single namespace) (in json or yaml format)
-> kubectl get namespaces/ns [single-ns-name] [-o json/yaml]
+> kubectl get namespaces/ns [namespaceName] [-o json/yaml]
 
 Get all the cluster info within one namespace (with more details, such as container, image, etc.)
-> kubectl get all --namespace/-n namespace-name [-o wide]
+> kubectl get all --namespace/-n namespacName [-o wide]
 
 Get all pods (or one pod) within one namespace (with labels)
-> kubectl get pods [single-pod-name] --namespace/-n namespace-name [--show-labels]
+> kubectl get pods [single-pod-name] --namespace/-n namespaceName [--show-labels]
 
 Get all (or one) deployment info within one namespace
-> kubectl get deployment [single-deployment-name] --namespace/-n namespace-name
+> kubectl get deployment [deploymentName] --namespace/-n namespaceName
 
 Get endpoints within one namespace (in yaml format)
-> kubectl get endpoints --namespace/-n namespace-name [-o yaml]
+> kubectl get endpoints --namespace/-n namespaceName [-o yaml]
 
 Get services within one namespace (sorted by timestamp)
-> kubectl get services --namespace/-n namespace-name [--sort-by=.metadata.creationTimestamp]
+> kubectl get services --namespace/-n namespaceName [--sort-by=.metadata.creationTimestamp]
 
 Get ingresses within one namespace
-> kubectl get ingresses --namespace/-n namespace-name
+> kubectl get ingresses --namespace/-n namespaceName
 
 Get container logs (streaming) within one namespace
-> kubectl logs [-f] pod-name [-c container-name] --namespace/-n namespace-name
+> kubectl logs [-f] podName [-c containerName] --namespace/-n namespaceName
 
 Forward one/more local port to a pod to access applications in a cluster
-> kubectl port-forward pod-name local_port:remote_port --namespace/-n namespace-name
+> kubectl port-forward podName localPort:remotePort --namespace/-n namespaceName
 
 Get a Bash shell to a running container
-> kubectl exec -it [-c container-name] pod-name -namespace/-n namespace-name -- /bin/bash
+> kubectl exec -it [-c containerName] podName -namespace/-n namespaceName -- /bin/bash
