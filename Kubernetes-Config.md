@@ -15,7 +15,7 @@ kubectl config get-contexts
 
 ### Use/Switch context
 ```
-kubectl config use-context ContextName/ClusterName
+kubectl config use-context contextName/clusterName
 ```
 You may need to re-login, such as "az login & az aks get-credentials ..." for Azure cloud.
 
