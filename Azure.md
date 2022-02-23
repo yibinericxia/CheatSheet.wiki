@@ -7,10 +7,10 @@ List all cloud names with the state of activeness and profile
 > az cloud list [--output/-o table]
 
 Set/Switch a cloud to be active
-> az cloud set --name/-n CloudName
+> az cloud set --name/-n cloudName
 
 Login the active cloud (limited to the resource scope)
-> az login [-scope ScopeName]
+> az login [-scope scopeName]
 
 Show the active cloud account info
 > az account show
@@ -25,10 +25,10 @@ Show Kubernetes cluster info, such as cluster name & resource group
 > az aks list [-o table]
 
 Get credentials to access Kubernetes cluster/service using the cluster name & resource group from "az aks listt -o table"
-> az aks get-credentials --name/-n ClusterName --resource-group/-g ResourceGroupName
+> az aks get-credentials --name/-n clusterName --resource-group/-g resourceGroupName
 
 List node pools in the Kubernetes cluster
-> az aks nodepool list --cluster-name ClusterName --resource-group ResourceGroupName
+> az aks nodepool list --cluster-name clusterName --resource-group resourceGroupName
 
 ### Reference
 https://docs.microsoft.com/en-us/cli/azure/reference-index?view=azure-cli-latest
