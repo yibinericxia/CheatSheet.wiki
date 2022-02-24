@@ -53,3 +53,8 @@ git fetch origin
 git reset --hard [origin/branchName]
 ```
 
+### Check who last modified code of a file
+```
+git blame -L startLine,endLine path/to/filename
+git blame -L startLine,+numberOfLine path/to/filename
+```
