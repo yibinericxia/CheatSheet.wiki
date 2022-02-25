@@ -26,6 +26,7 @@ Get container logs (streaming) within one namespace
 
 Forward one/more local port to a pod or service to access applications in a cluster
 > kubectl port-forward podName localPort:remotePort --namespace/-n namespaceName
+
 > kubectl port-forward svc/serviceName localPort:remotePort --namespace/-n namespaceName
 
 Get a Bash shell to a running container
