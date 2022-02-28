@@ -1,6 +1,4 @@
-### Docker System
-
-Show Docker system information
+### Show Docker system information
 > docker system info
 
 Reference:
