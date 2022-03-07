@@ -4,6 +4,9 @@
 ### List the containers running [including stopped ones)
 > docker container ls [-a]
 
+### Show the live stream (or disable streaming) of all (or one) container resource
+> docker stats [--no-stream] [containerName]
+
 ### Run a container
 > docker [container] run --name containerName imageName:version
 
