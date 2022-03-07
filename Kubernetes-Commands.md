@@ -32,5 +32,5 @@ Forward one/more local port to a pod or service to access applications in a clus
 
 > kubectl port-forward svc/serviceName localPort:remotePort --namespace/-n namespaceName
 
-Get a Bash shell to a running container
-> kubectl exec -it [-c containerName] podName -namespace/-n namespaceName -- /bin/bash
+Get a shell (or particularly Bash) to a running container
+> kubectl exec -it [-c containerName] podName -namespace/-n namespaceName -- /bin/sh(/bash)
