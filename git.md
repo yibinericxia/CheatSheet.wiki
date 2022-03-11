@@ -14,10 +14,14 @@ git branch
 git clone git@github.com:orgName/repoName.git
 ```
 
-### Create a new branch from the default current (or another) branch and switch to it. Check out a file
+### Create a new branch from the default current (or another) branch and switch to it.
 ```
 git checkout -b newBranchName [anotherBranchName]
-git checkout path/to/the/file1 path/to/the/file2 
+```
+
+### Check out one file (or more)
+```
+git checkout path/to/the/file1 [path/to/the/file2]
 ```
 
 ### Commit some or all changes
