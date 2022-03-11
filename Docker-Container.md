@@ -21,3 +21,6 @@
 
 ### Check container logs [the last number of lines]
 > docker [container] logs containerName [--tail number]
+
+### Access container via bash (or run command)
+> docker exec -it containerName bash/command
