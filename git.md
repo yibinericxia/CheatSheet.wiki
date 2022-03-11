@@ -24,8 +24,9 @@ git checkout -b newBranchName [anotherBranchName]
 git checkout path/to/the/file1 [path/to/the/file2]
 ```
 
-### Commit some or all changes
+### Commit all changes or just some files
 ```
+git add . 
 git add path/to/the/file1 path/to/the/file2 
 git commit -m "commit message"
 ```
