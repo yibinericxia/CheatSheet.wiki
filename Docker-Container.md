@@ -7,8 +7,8 @@
 ### Show the live stream (or disable streaming) of all (or one) container resource
 > docker stats [--no-stream] [containerName]
 
-### Run a container
-> docker [container] run --name containerName imageName:version
+### Run a container (in background with port published) 
+> docker [container] run [--detach/-d] [--publish/-p localPort:containerPort] --name containerName imageName:version
 
 ### Stop a running container
 > docker [container] stop containerName
