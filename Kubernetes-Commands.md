@@ -15,7 +15,7 @@ Get all (or one) deployment info within one namespace
 Get endpoints within one namespace (in yaml format)
 > kubectl get endpoints --namespace/-n namespaceName [-o yaml]
 
-Get services within one namespace (sorted by timestamp)
+Get services for IP, ports, etc within one namespace (sorted by timestamp)
 > kubectl get services/svc --namespace/-n namespaceName [--sort-by=.metadata.creationTimestamp]
 
 Get ingresses within one namespace
@@ -26,6 +26,7 @@ Get pod and its container info
 
 Get the API resources with their short name, version, namespaced status, kind, etc
 > kubectl api-resources
+
 > kubectl api-vversions
 
 Get pod container logs (streaming) within one namespace
