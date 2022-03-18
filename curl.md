@@ -28,7 +28,7 @@ curl --data/-d "key1=value1&key2=value2" -X PUT endpoint
 ```
 Delete
 ```
-curl -X Delete endpoint
+curl -X DELETE endpoint
 ```
 
 ### Retrieve all information 
