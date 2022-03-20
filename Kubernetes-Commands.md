@@ -8,31 +8,37 @@ Get all (or a set of) the cluster resource info within one namespace (with more 
 
 Get all pods (or one pod) within one namespace (with labels)
 > kubectl get pods/po [podName] --namespace/-n namespaceName [--show-labels]
+
 Check all (or one) pod state and its container info
 > kubectl describe pods [podName] --namespace/-n namespaceName
 
 Get all (or one) deployment info within one namespace
 > kubectl get deployments/deploy [deploymentName] --namespace/-n namespaceName
+
 Check all (or one) deployment state
 > kubectl describe deploy [deploymentName] --namespace/-n namespaceName
 
 Get all (or one) ReplicaSet info within one namespace
 > kubectl get replicasets/rs [rsName] --namespace/-n namespaceName
+
 Check all (or one) ReplicaSet state
 > kubectl describe rs [rsName] --namespace/-n namespaceName
 
 Get endpoints within one namespace (in yaml format)
 > kubectl get endpoints/ep --namespace/-n namespaceName [-o yaml]
+
 Check all (or one) endpoints state
 > kubectl describe ep [epName] --namespace/-n namespaceName
 
 Get services for IP, ports, etc within one namespace (sorted by timestamp)
 > kubectl get services/svc --namespace/-n namespaceName [--sort-by=.metadata.creationTimestamp]
+
 Check all (or one) servicee state
 > kubectl describe svc [svcName] --namespace/-n namespaceName
 
 Get ingresses within one namespace
 > kubectl get ingresses/ing --namespace/-n namespaceName
+
 Check all (or one) ingress state
 > kubectl describe ing [ingressName] --namespace/-n namespaceName
 
