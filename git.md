@@ -24,6 +24,11 @@ git checkout -b newBranchName [anotherBranchName]
 git checkout path/to/the/file1 [path/to/the/file2]
 ```
 
+### Display entire history of the file change
+```
+git log --follow -p -- path/to/file
+```
+
 ### Commit all changes or just some files
 ```
 git add . 
@@ -38,6 +43,10 @@ git commit -a -m "commit message"
 ### Show the difference between current un-committed (from the staged or check for whitespace)
 ```
 git diff [--staged] [--check]
+```
+### Show the difference between two branches
+```
+git diff branch1 branch2
 ```
 
 ### Keep the change without commit and switch to another branch. List all stashed changes.
