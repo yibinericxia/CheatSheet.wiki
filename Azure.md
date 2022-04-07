@@ -22,7 +22,7 @@ List the active cloud account info
 If needed, subscribe with the id which can be found in the result from "az account list"
 > az account set --subscription/-s id
 
-### Azure Kubernetes (aks) related info
+### Azure Kubernetes Service (aks) related info
 Get Kubernetes cluster info, such as cluster name & resource group
 > az aks list [-o table]
 
@@ -32,7 +32,7 @@ Get credentials to access Kubernetes cluster/service using the cluster name & re
 List node pools in the Kubernetes cluster
 > az aks nodepool list --cluster-name clusterName --resource-group resourceGroupName
 
-### Azure container registry (acr)
+### Azure Container Registry (acr)
 Show individual registry instance info
 > az acr show --name/-n registryName
 
