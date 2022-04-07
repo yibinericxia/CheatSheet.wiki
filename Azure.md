@@ -1,5 +1,6 @@
-### Azure Client (azure-cli)
+## Azure Client (azure-cli)
 
+### General info on cloud and account
 Show the version of the installed azure-cli
 > az --version/-v
 
@@ -21,7 +22,8 @@ List the active cloud account info
 If needed, subscribe with the id which can be found in the result from "az account list"
 > az account set --subscription/-s id
 
-Show Kubernetes cluster info, such as cluster name & resource group
+### Get Kubernetes related info
+Get Kubernetes cluster info, such as cluster name & resource group
 > az aks list [-o table]
 
 Get credentials to access Kubernetes cluster/service using the cluster name & resource group from "az aks listt -o table"
@@ -29,6 +31,16 @@ Get credentials to access Kubernetes cluster/service using the cluster name & re
 
 List node pools in the Kubernetes cluster
 > az aks nodepool list --cluster-name clusterName --resource-group resourceGroupName
+
+### Get Azure container registry (Acr)
+Show individual registry instance info
+> az acr shoow --name/-n registryName
+
+Health check
+> az acr check-health -n registryName --yes [--ignore-errors]
+
+List repositories
+> az acr repository liist -n registryName
 
 ### Reference
 https://docs.microsoft.com/en-us/cli/azure/reference-index?view=azure-cli-latest
