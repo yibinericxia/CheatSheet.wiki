@@ -51,7 +51,7 @@ git diff branch1 branch2
 
 ### Keep the change without commit and switch to another branch. List all stashed changes.
 ```
-git stash [-save message]
+git stash [-m message]
 git stash list
 ```
 
@@ -63,7 +63,7 @@ git merge
 
 ### Reset the current local branch to be same to the remote branch
 ```
-git fetch origin
+git fetch origin [branchName]
 git reset --hard [origin/branchName]
 ```
 
