@@ -49,10 +49,11 @@ git diff [--staged] [--check]
 git diff branch1 branch2
 ```
 
-### Keep the change without commit and switch to another branch. List all stashed changes.
+### Keep the change without commit and go back to the clean branch. List/show all stashed changes, or apply/drop a particular stash entry
 ```
-git stash [-m message]
-git stash list
+git stash [push] [-m message]
+git stash list/show [entry#]
+git stash apply/drop [entry#]
 ```
 
 ### Fetch, merge branches
