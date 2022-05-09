@@ -44,9 +44,9 @@ git commit -a -m "commit message"
 ```
 git diff [--staged] [--check]
 ```
-### Show the difference between two branches
+### Show the difference between two branches (for a particular path)
 ```
-git diff branch1 branch2
+git diff branch1 branch2 [path]
 ```
 
 ### Keep the change without commit and go back to the clean branch. List/show all stashed changes, or apply/drop a particular stash entry
