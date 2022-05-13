@@ -62,7 +62,7 @@ git fetch branchName
 git merge
 ```
 
-### Merge code under a specific folder
+### Merge code from the branch under a specific folder
 ```
 git checkout --patch origin/[branchName] folderName
 ```
