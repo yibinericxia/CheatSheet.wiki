@@ -62,6 +62,11 @@ git fetch branchName
 git merge
 ```
 
+### Merge code under a specific folder
+```
+git checkout --patch origin/[branchName] folderName
+```
+
 ### Reset the current local branch to be same to the remote branch
 ```
 git fetch origin [branchName]
