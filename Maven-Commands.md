@@ -1,5 +1,5 @@
-### Install into the repository [after clean]
-> mvn [clean] install
+### Install into the repository [after clean] [force to update snapshots on remote repositories]
+> mvn [-U] [clean] install
 
 ### Run the tests
 > mvn [clean] test
