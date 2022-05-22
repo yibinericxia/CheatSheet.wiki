@@ -6,6 +6,7 @@
 
 ### Run Spring Boot application or repackage
 > mvn spring-boot:run -Dspring-boot.run.jvmArguments="-Dserver.port=8080 ..."
+
 > mvn spring-boot:repackage
 
 We can use the environment variable $MAVEN_OPTS
