@@ -10,3 +10,6 @@
 ### Create and show the dependency tree [with debug info]
 > mvn dependency:tree [-X]
 
+### Package (skip tests)
+> mvn [clean] package [-DskipTests]
+
