@@ -14,3 +14,5 @@ We can use the environment variable $MAVEN_OPTS
 
 We can check the content of the .jar file
 > jar tf path/to/xx.jar
+
+> unzip -l path/to/xx.jar
