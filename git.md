@@ -78,3 +78,9 @@ git reset --hard [origin/branchName]
 git blame [-e] [-L startLine,endLine] path/to/filename
 git blame [-e] [-L startLine,+/-numberOfLine] path/to/filename
 ```
+
+
+### Test SSH connection
+```
+ssh -T git@github.com
+```
