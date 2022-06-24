@@ -16,7 +16,7 @@ Login the active cloud (limited to the resource scope)
 Show the active cloud account info
 > az account show
 
-List the active cloud account info
+List all the cloud account info
 > az account list
 
 If needed, subscribe with the id which can be found in the result from "az account list"
