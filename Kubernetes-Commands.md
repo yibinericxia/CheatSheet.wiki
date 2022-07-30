@@ -36,11 +36,23 @@ Get services for IP, ports, etc within one namespace (sorted by timestamp)
 Check all (or one) servicee state
 > kubectl describe svc [svcName] --namespace/-n namespaceName
 
+Get deployment within one namespace
+> kubectl get deployment/deploy --namespace/-n namespaceName
+
+Check all (or one) deployment info
+> kubectl describe deploy [deployName] --namespace/-n namespaceName
+
 Get ingresses within one namespace
 > kubectl get ingresses/ing --namespace/-n namespaceName
 
 Check all (or one) ingress state
 > kubectl describe ing [ingressName] --namespace/-n namespaceName
+
+Get ConfigMap within one namespace
+> kubectl get configmaps/cm --namespace/-n namespaceName
+
+Check all (or one) ConfigMap information
+> kubectl describe cm [cmName] --namespace/-n namespaceName
 
 Get the API resources with their short name, version, namespaced status, kind, etc
 > kubectl api-resources
