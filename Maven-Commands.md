@@ -7,6 +7,9 @@
 ### Run the tests
 > mvn [clean] test
 
+### Run a specific goal in the phase via "mvn <plugin_name>:<goal_name>", such as
+> mvn jacoco:report
+
 ### Run the Java application
 > mvn exec:java
 
@@ -25,3 +28,5 @@
 ### Package (skip tests)
 > mvn [clean] package [-DskipTests]
 
+### Reference
+https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html
