@@ -9,12 +9,13 @@
 
 ### Run a specific goal in the plugin via "mvn <plugin_name>:<goal_name>", such as
 > mvn jacoco:report
-
-### Run the Java application
-> mvn exec:java
+> mvn spring-boot:help
 
 ### Run the SpringBoot application
 > mvn spring-boot:run
+
+### Run the Java application
+> mvn exec:java
 
 ### Create and show the dependency tree [with debug info]
 > mvn dependency:tree [-X]
