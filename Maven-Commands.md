@@ -9,6 +9,7 @@
 
 ### Run a specific goal in the plugin via "mvn <plugin_name>:<goal_name>", such as
 > mvn jacoco:report
+
 > mvn spring-boot:help
 
 ### Run the SpringBoot application
