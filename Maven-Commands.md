@@ -1,11 +1,11 @@
 ### Maven configuration info
 > mvn -v
 
+### Run a phase or phases in order via "mvn <phase_name1> <phase_name2> ...", such as
+> mvn clean test
+
 ### Install into the repository [after clean] [force to update snapshots on remote repositories]
 > mvn [-U] [clean] install
-
-### Run the tests
-> mvn [clean] test
 
 ### Run a specific goal in the phase via "mvn <plugin_name>:<goal_name>", such as
 > mvn jacoco:report
