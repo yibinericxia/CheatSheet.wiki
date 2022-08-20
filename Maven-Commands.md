@@ -7,7 +7,7 @@
 ### Install into the repository [after clean] [force to update snapshots on remote repositories]
 > mvn [-U] [clean] install
 
-### Run a specific goal in the phase via "mvn <plugin_name>:<goal_name>", such as
+### Run a specific goal in the plugin via "mvn <plugin_name>:<goal_name>", such as
 > mvn jacoco:report
 
 ### Run the Java application
