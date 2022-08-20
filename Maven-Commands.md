@@ -1,8 +1,8 @@
 ### Maven configuration info
 > mvn -v
 
-### Run a phase or phases in order via "mvn <phase_name1> <phase_name2> ...", such as
-> mvn clean test
+### Run a phase (it will run all the preceding phases also unless skipping such as -DskipTests)
+> mvn test
 
 ### Install into the repository [after clean] [force to update snapshots on remote repositories]
 > mvn [-U] [clean] install
