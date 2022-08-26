@@ -3,6 +3,9 @@
 * [curl](curl)
 * [nc](nc)
 
+### Postgres 
+* [psql commands](psql-commands)
+
 ### Maven
 * [project](maven-project)
 * [commands](maven-commands)
