@@ -1,7 +1,7 @@
-### Connect (in case another host with SSL mode)
+### Connect (in case another host)
 
 ```
-psql -d dbname -u myusername [-h hostname] ["sslmode=required"]
+psql -d dbname -U myusername [-h hostname]
 ```
 
 ### Change your password
@@ -42,7 +42,7 @@ postgresdb=# \dn
 ### list and describe table
 ```
 postgresdb=# \dt
-postgresdb=# \t tablename
+postgresdb=# \d tablename
 ```
 
 ### list functions
