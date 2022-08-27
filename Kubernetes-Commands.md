@@ -12,6 +12,9 @@ Get all pods (or one pod) within one namespace (with labels)
 Check all (or one) pod state and its container info
 > kubectl describe pods [podName] --namespace/-n namespaceName
 
+Get all detailed information on a pod in yaml format
+> kubectl get pod podName --namespace/-n namespaceName -o yaml
+
 Get all (or one) deployment info within one namespace
 > kubectl get deployments/deploy [deploymentName] --namespace/-n namespaceName
 
