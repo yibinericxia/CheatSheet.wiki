@@ -41,8 +41,13 @@ postgresdb=# \dn
 
 ### list and describe table
 ```
-postgresdb=# \dt
-postgresdb=# \d tablename
+postgresdb=# \dt schemaname.*
+postgresdb=# \d schemaname.tablename
+```
+
+### list indexes
+```
+postgresdb=# \di schemaname.*
 ```
 
 ### list functions
