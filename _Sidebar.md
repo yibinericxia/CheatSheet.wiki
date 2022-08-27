@@ -5,7 +5,7 @@
 
 ### Postgres 
 * [psql commands](psql-commands)
-* [pg_dump & pg_store](pg_dump_and_pg_store)
+* [pg_dump & pg_store](pg_dump-and-pg_store)
 
 ### Maven
 * [project](maven-project)
