@@ -52,12 +52,12 @@ postgresdb=# \di schemaname.*
 
 ### list functions
 ```
-postgresdb=# \df
+postgresdb=# \df schemaname.*
 ```
 
 ### list views
 ```
-postgresdb=# \dv
+postgresdb=# \dv schemaname.*
 ```
 
 ### turn on/off query execution time
