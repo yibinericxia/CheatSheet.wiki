@@ -1,8 +1,10 @@
 ### Maven configuration info
 > mvn -v
 
-### Run a phase (it will run all the preceding phases unless skipping such as -DskipTests)
-> mvn test
+### Run a test phase (it will run all the preceding phases unless skipping such as -DskipTests) after clean 
+> mvn clean test
+
+> mvn -s path/to/specific/settings-file -f path/to/specific/pom-file clean test
 
 ### Install into the repository [after clean] [force to update snapshots on remote repositories]
 > mvn [-U] [clean] install
