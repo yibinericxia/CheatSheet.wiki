@@ -33,6 +33,9 @@ List node pools in the Kubernetes cluster
 > az aks nodepool list --cluster-name clusterName --resource-group resourceGroupName
 
 ### Azure Container Registry (acr)
+List registry names
+> az acr list -o table
+
 Show individual registry instance info
 > az acr show --name/-n registryName
 
