@@ -24,9 +24,9 @@ postgresdb=# \h select
 postgresdb=# select version();
 ```
 
-### show the command history
+### show the command history [and save it to a file]
 ```
-postgresdb=# \s
+postgresdb=# \s [filename]
 ```
 
 ### list users
@@ -63,6 +63,26 @@ postgresdb=# \dv schemaname.*
 ### turn on/off query execution time
 ```
 postgresdb=# \timing
+```
+
+### open editor (if alternative editor has been specified)
+```
+postgresdb=# \e
+```
+
+### run commands from a file
+```
+postgresdb=# \i path/to/filename
+```
+
+### stop[or specify] a file for output instead of the terminal
+```
+postgresdb=# \o [filename]
+```
+
+### run a shell command
+```
+postgresdb=# \! shell-command
 ```
 
 ### quit psql
