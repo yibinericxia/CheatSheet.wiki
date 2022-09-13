@@ -4,6 +4,12 @@
 psql -d dbname -U myusername [-h hostname]
 ```
 
+### Connect and run a command with the results saved in a file
+
+```
+psql -d dbname -U myusername [-h hostname] -c "select * from mytable" >> myfilename
+```
+
 ### Change your password
 
 ```
