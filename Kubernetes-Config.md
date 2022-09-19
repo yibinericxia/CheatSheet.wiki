@@ -1,3 +1,8 @@
+### Get installed kubectl version (client)
+```
+kuberctl version [--client]
+```
+
 ### View config settings
 ```
 kuberctl config view
