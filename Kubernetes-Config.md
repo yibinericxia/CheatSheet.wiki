@@ -3,9 +3,9 @@
 kuberctl version [--client]
 ```
 
-### View config settings
+### View config settings (with the current context only)
 ```
-kuberctl config view
+kuberctl config view [--minify]
 ```
 
 ### Get current context
