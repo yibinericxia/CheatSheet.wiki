@@ -68,6 +68,17 @@ Get the API resources with their short name, version, namespaced status, kind, e
 Get pod container logs (streaming) within one namespace
 > kubectl logs [-f] podName [-c containerName] --namespace/-n namespaceName
 
+### Copy files/directories from or to container
+
+Copy from src to dest (format for container file is namespaceName/podName:/path/to/file)
+> kubectl cp src dest
+
+Copy a pod file from a container to local
+> kubectl exec -n namespaceName podName -- tar cf - /path/to/pod/file | tar xf - -C /path/to/local/file
+
+Copy a local file to a remote pod in namespace
+> tar cf - /path/to/local/file | kubectl exec -i -n namespaceName podName -- tar xf - -C /path/to/pod/file
+
 ### Get access to container/application
 
 Forward one/more local port to a pod or service to access applications in a cluster
