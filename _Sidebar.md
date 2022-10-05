@@ -13,9 +13,9 @@
 
 ### Docker
 * [general info](docker-general-info)
+* [registry](docker-registry)
 * [image](docker-image)
 * [container](docker-container)
-* [registry](docker-registry)
 
 ### Kubernetes
 * [config](kubernetes-config)
