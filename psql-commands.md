@@ -76,6 +76,11 @@ postgresdb=# \timing
 postgresdb=# \e
 ```
 
+### save the query results in csv file
+```
+postgresdb=# \copy (select * from mytable) to path/to/filename.csv csv header;
+```
+
 ### run commands from a file
 ```
 postgresdb=# \i path/to/filename
