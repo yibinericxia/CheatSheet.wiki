@@ -60,6 +60,9 @@ Get ConfigMap within one namespace
 Check all (or one) ConfigMap information
 > kubectl describe cm [cmName] --namespace/-n namespaceName
 
+Show top pods (or the individual pod) with their resource monitoring metrics, such as cpu and memory usage 
+> kubectl top pod [podName] --namespace/-n namespaceName
+
 Get the API resources with their short name, version, namespaced status, kind, etc
 > kubectl api-resources
 
