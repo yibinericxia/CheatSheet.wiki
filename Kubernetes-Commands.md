@@ -6,6 +6,9 @@ Get namespaces (or a single namespace) (in json or yaml format)
 Get all (or a set of) the cluster resource info within one namespace (with more details, such as container, image, etc.)
 > kubectl get all/[pods,svc] --namespace/-n namespacName [-o wide]
 
+Get all pods in all namespaces
+> kubectl get pods --all-namespaces/-A
+
 Get all pods (or one pod) within one namespace (with labels)
 > kubectl get pods/po [podName] --namespace/-n namespaceName [--show-labels]
 
