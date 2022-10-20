@@ -3,20 +3,21 @@
 kuberctl version [--client]
 ```
 
-### Set a cluster entry in the kubeconfig
+### Set a cluster entry in the kubeconfig (using a certificate file)
 ```
-kubectl config set-cluster clusterName --server=serverHost
+kubectl config set-cluster clusterName --server=serverHost [--certificate-authority=caFilename]
 ```
 
-### Set a new user credentials to add authentication to kubeconfig with token or username/password
+### Set a new user credentials to add authentication to kubeconfig with certificate file, base64-encoded data access token or username/password
 ```
-kubectl config set-credentials userEntryName --auth-provider=oidc --auth-provider-arg=... --token=...
-kubectl config set-credentials userEntryName --username=... --password=...
+kubectl config set-credentials userName --auth-provider=oidc --client-certificate=certFilename --client-key=keyFilename
+kubectl config set-credentials userName --auth-provider=oidc --auth-provider-arg=... --token=...
+kubectl config set-credentials userName --username=... --password=...
 ```
 
 ### Set a context for the user in the cluster
 ```
-kubectl config set-context userEntryName --cluster=clusterName --user=userEntryName
+kubectl config set-context contextName --cluster=clusterName --user=userName
 ```
 
 ### View config settings (with the current context only)
@@ -29,7 +30,7 @@ kuberctl config view [--minify]
 kubectl config current-context
 ```
 
-### Get contexts
+### Get all contexts
 ```
 kubectl config get-contexts
 ```
@@ -38,5 +39,13 @@ kubectl config get-contexts
 ```
 kubectl config use-context contextName/clusterName
 ```
+
+### Remove a user/context/cluster
+```
+kubectl config unset users.userName
+kubectl config unset contexts.contextName
+kubectl config unset clusters.clusterName
+```
+
 You may need to re-login, such as "az login & az aks get-credentials ..." for Azure cloud.
 
