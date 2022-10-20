@@ -47,5 +47,5 @@ kubectl config unset contexts.contextName
 kubectl config unset clusters.clusterName
 ```
 
-You may need to re-login, such as "az login & az aks get-credentials ..." for Azure cloud.
+You may need to re-login, such as "az login & az aks get-credentials ..." [commands] (https://github.com/yibinericxia/CheatSheet/wiki/azure) for the Azure cloud.
 
