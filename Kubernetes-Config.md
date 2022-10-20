@@ -10,7 +10,7 @@ kubectl config set-cluster clusterName --server=serverHost [--certificate-author
 
 ### Set a new user credentials to add authentication to kubeconfig with certificate file, base64-encoded data access token or username/password
 ```
-kubectl config set-credentials userName --auth-provider=oidc --client-certificate=certFilename --client-key=keyFilename
+kubectl config set-credentials userName --client-certificate=certFilename --client-key=keyFilename
 kubectl config set-credentials userName --auth-provider=oidc --auth-provider-arg=... --token=...
 kubectl config set-credentials userName --username=... --password=...
 ```
@@ -47,5 +47,5 @@ kubectl config unset contexts.contextName
 kubectl config unset clusters.clusterName
 ```
 
-You may need to re-login, such as "az login", "az aks get-credentials" [commands](https://github.com/yibinericxia/CheatSheet/wiki/azure) if you use the Azure cloud.
+You may need to re-login, such as "az login", "az aks get-credentials" [azure-cli commands](https://github.com/yibinericxia/CheatSheet/wiki/azure) if you use the Azure cloud.
 
