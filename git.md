@@ -56,6 +56,17 @@ git stash list/show [entry#]
 git stash apply/drop [entry#]
 ```
 
+### Restore the previous state by undoing the commit of a file or all commits under the path
+```
+git restore --staged filename
+git restore --staged path
+```
+
+### Discard uncommitted changes (or restore to the particular revision)
+```
+git restore [--source commit#] filename
+```
+
 ### Fetch, merge branches
 ```
 git fetch branchName
