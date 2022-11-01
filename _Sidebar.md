@@ -2,6 +2,7 @@
 * [git](git)
 * [curl](curl)
 * [nc](nc)
+* [npm](npm)
 
 ### Postgres 
 * [psql commands](psql-commands)
