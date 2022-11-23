@@ -5,6 +5,12 @@ Dump the database of mydb into a dump file "mydb.dump"
 pg_dump -Fc mydb > mydb.dump
 ```
 
+Extract the data from a table into a script
+```
+pg_dump --column-inserts --data-only --table=tblName mydb > tblName.sql
+```
+
+
 ### pg_restore
 
 Restore the database from the dump file with the same database name (after "dropdb mydb")
