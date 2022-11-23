@@ -7,7 +7,7 @@ pg_dump -Fc mydb > mydb.dump
 
 Extract the data from a table into a script
 ```
-pg_dump --column-inserts --data-only --table=tblName mydb > tblName.sql
+pg_dump --column-inserts --data-only --table=schemaName.tblName [-h hostname -d mydb -U username] > tblName.sql
 ```
 
 
