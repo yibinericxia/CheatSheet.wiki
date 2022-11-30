@@ -23,10 +23,10 @@ If needed, subscribe with the id which can be found in the result from "az accou
 > az account set --subscription/-s id
 
 ### Azure Kubernetes Service (aks) related info
-Get Kubernetes cluster info, such as cluster name & resource group
+Get Kubernetes cluster info, such as cluster name, resource group, location, etc.
 > az aks list [-o table]
 
-Get credentials to access Kubernetes cluster/service using the cluster name & resource group from "az aks listt -o table"
+Get credentials to access Kubernetes cluster/service using the cluster name & resource group from "az aks list -o table"
 > az aks get-credentials --name/-n clusterName --resource-group/-g resourceGroupName
 
 List node pools in the Kubernetes cluster
