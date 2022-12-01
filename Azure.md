@@ -45,5 +45,12 @@ Health check (ignore errors)
 List repositories
 > az acr repository list -n registryName
 
+## Extensions
+
+### Resource-graph
+
+Query resources requesting some resource fields, such as id, name resourceGroup, etc. (with more conditions)
+> az graph query -q "project id, name, resourceGroup, type, location, tags | where type =~ 'microsoft.containerregistry/registries"
+
 ### Reference
 https://docs.microsoft.com/en-us/cli/azure/reference-index?view=azure-cli-latest
