@@ -11,6 +11,9 @@
 
 > mvn clean install -PprofileID
 
+### List all the active profiles and where they are defined (pom.xml, profiles.xml, or ~/.m2/settings.xml, etc)
+> mvn help:active-profiles
+
 ### Run a specific goal in the plugin via "mvn <plugin_name>:<goal_name>", such as
 > mvn jacoco:report
 
