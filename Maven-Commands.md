@@ -8,6 +8,7 @@
 
 ### Install into the repository [after clean] [force to update snapshots on remote repositories]
 > mvn [-U] [clean] install
+> mvn clean install -PprofileID
 
 ### Run a specific goal in the plugin via "mvn <plugin_name>:<goal_name>", such as
 > mvn jacoco:report
