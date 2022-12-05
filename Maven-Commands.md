@@ -1,41 +1,59 @@
 ### Maven configuration info
-> mvn -v
+```
+mvn -v
+```
 
 ### Run a test phase (it will run all the preceding phases unless skipping such as -DskipTests) after clean 
-> mvn clean test
-
-> mvn -s path/to/specific/settings-file -f path/to/specific/pom-file clean test
+```
+mvn clean test
+mvn -s path/to/specific/settings-file -f path/to/specific/pom-file clean test
+```
 
 ### Install into the repository [after clean] [force to update snapshots on remote repositories]
-> mvn [-U] [clean] install
-
-> mvn clean install -PprofileID
+```
+mvn [-U] [clean] install
+mvn clean install -P profileID
+```
 
 ### List all the active profiles and where they are defined (pom.xml, profiles.xml, or ~/.m2/settings.xml, etc)
-> mvn help:active-profiles
+```
+mvn help:active-profiles
+```
 
 ### Run a specific goal in the plugin via "mvn <plugin_name>:<goal_name>", such as
-> mvn jacoco:report
-
-> mvn spring-boot:help
+```
+mvn jacoco:report
+mvn spring-boot:help
+```
 
 ### Run the SpringBoot application
-> mvn spring-boot:run
+```
+mvn spring-boot:run
+```
 
 ### Run the Java application
-> mvn exec:java
+```
+mvn exec:java
+```
 
 ### Create and show the dependency tree [with debug info]
-> mvn dependency:tree [-X]
+```
+mvn dependency:tree [-X]
+```
 
 ### Resolve the dependencies [update snapshots with debug info]
-> mvn dependency:resolve [-U -X]
+```
+mvn dependency:resolve [-U -X]
+```
 
 ### Purge local repository [ with verbose output and other options]
-> mvn dependency:purge-local-repository [-Dverbose -Dinclude:myorg.group.id -DresolutionFuzziness=groupId -Dexclude=myorg.myproject.myartifact]
+```
+mvn dependency:purge-local-repository [-Dverbose -Dinclude:myorg.group.id -DresolutionFuzziness=groupId -Dexclude=myorg.myproject.myartifact]
+```
 
 ### Package (skip tests)
-> mvn [clean] package [-DskipTests]
-
+```
+mvn [clean] package [-DskipTests]
+```
 ### Reference
 https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html
