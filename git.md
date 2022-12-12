@@ -4,9 +4,10 @@ git config --list
 git config --edit [--local/--global]
 ```
 
-### List all branches
+### List all branches and rename the current local branch
 ```
 git branch
+git branch -m newBranchName
 ```
 
 ### Clone a project from GitHub
