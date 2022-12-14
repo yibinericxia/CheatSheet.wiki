@@ -1,3 +1,13 @@
+### Install (without saving to dependencies) a package and any packages it depends on (force to fetch remote resources)
+```
+npm install [--no-save] [--force] [package1] [@scope/package2] 
+```
+
+### Remove a package from node_modules (not from package.json or package-lock.json)
+```
+npm uninstall [--no-save] [package1] [@scope/package2] 
+```
+
 ### Create symbolic link globally, or to a package or a package folder
 ```
 npm link [<package-spec1>] [<package-spec2>] 
@@ -6,8 +16,18 @@ npm link [/path/to/folder]
 
 ### Remove symbolic link globally, or to a package or a package folder (not from node_modules) 
 ```
-npm unlink [--no-save] [<package-spec1>] [<package-spec2>] 
+npm unlink [--no-save] [<package1>] [<package2>] 
 npm unlink [/path/to/folder]
+```
+
+### Uninstall the linked packages
+```
+npm rm [--global] [<package1>] [<package2>] 
+```
+
+### Show the linked packages
+```
+npm ls [--global] --link=true
 ```
 
 ### References:
