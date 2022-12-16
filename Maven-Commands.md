@@ -9,10 +9,10 @@ mvn clean test
 mvn -s path/to/specific/settings-file -f path/to/specific/pom-file clean test
 ```
 
-### Install into the repository [after clean] [force to update snapshots on remote repositories]
+### Install into the repository [after clean] [force to update snapshots on remote repositories] or use one particular profile with debug info
 ```
 mvn [-U] [clean] install
-mvn clean install -P profileID
+mvn clean install -P profileID -e -X
 ```
 
 ### List all the active profiles and where they are defined (pom.xml, profiles.xml, or ~/.m2/settings.xml, etc)
