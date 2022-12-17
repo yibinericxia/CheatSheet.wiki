@@ -20,6 +20,11 @@ mvn clean install -P profileID -e -X
 mvn help:active-profiles
 ```
 
+### Show the effective global and user setting
+```
+mvn help:effective-settings
+```
+
 ### Run a specific goal in the plugin via "mvn <plugin_name>:<goal_name>", such as
 ```
 mvn jacoco:report
@@ -56,4 +61,6 @@ mvn dependency:purge-local-repository [-Dverbose -Dinclude:myorg.group.id -Dreso
 mvn [clean] package [-DskipTests]
 ```
 ### Reference
-https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html
+
+* https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html
+* [maven automation](https://github.com/yibinericxia/documents/wiki/automation)
