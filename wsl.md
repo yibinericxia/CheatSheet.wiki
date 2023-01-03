@@ -25,6 +25,12 @@ wsl --set-version Ubuntu 2
 wsl --status
 ```
 
+### Run or terminate the distribution, for example, Ubuntu
+```
+wsl --distribution/-d Ubuntu
+wsl --terminate/-t Ubuntu
+```
+
 ### Run docker/kubectl commands if they are installed in your WSL distribution
 ```
 wsl docker ps
