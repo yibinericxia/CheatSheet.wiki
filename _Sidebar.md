@@ -3,6 +3,7 @@
 * [curl](curl)
 * [nc](nc)
 * [npm](npm)
+* [wsl](wsl)
 
 ### Postgres 
 * [psql commands](psql-commands)
