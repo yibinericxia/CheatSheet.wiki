@@ -1,6 +1,14 @@
-### Use the build-in task of **init** to create a new Gradle project with a specific type or convert a Maven project into gradle one
+### Gradle Info
 ```
-gradle init
-gradle init --type java-application
+gradle -v
 ```
 
+### Use the build-in task init to create a Gradle project or convert a Maven project
+```
+gradle init
+```
+
+### Use init to create a Gradle project with a specific type
+```
+gradle init --type java-application
+```
