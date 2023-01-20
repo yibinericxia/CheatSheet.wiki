@@ -14,6 +14,7 @@
 * [commands](maven-commands)
 
 ### Gradle
+* [project](gradle-project)
 * [commands](gradle-commands)
 
 ### Docker
