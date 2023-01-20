@@ -13,6 +13,9 @@
 * [project](maven-project)
 * [commands](maven-commands)
 
+### Gradle
+* [commands](gradle-commands)
+
 ### Docker
 * [general info](docker-general-info)
 * [registry](docker-registry)
