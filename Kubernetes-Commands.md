@@ -99,3 +99,6 @@ Get a shell (or particularly Bash) to a running container
 
 Delete a particular pod
 > kubectl delete pod podName -namespace/-n namespaceName 
+
+Delete a particular ConfigMap
+> kubectl delete cm cmName -n namespaceName
