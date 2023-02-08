@@ -1,3 +1,9 @@
+### List or edit all the config settings (with the defaults and in json format)
+```
+npm config list/ls [-l] [--json]
+npm config edit [--global]
+```
+
 ### Install (without saving to dependencies) a package and any packages it depends on (force to fetch remote resources)
 ```
 npm install [--no-save] [--force] [package1] [@scope/package2] 
