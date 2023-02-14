@@ -45,6 +45,19 @@ Health check (ignore errors)
 List repositories
 > az acr repository list -n registryName
 
+### Azure Blob Storage
+List storage account keys in JSON (or in table)
+> az storage account keys list -n accountName [-o table]
+
+List blobs under a container (in table)
+> az storage blob list --container-name containerName --account-name accountName --account-key accountKey [-o table]
+
+Upload file
+> az storage blob upload --container-name containerName --name blobName --file fileName
+
+Move blob from one storage account to another
+> az storage blob copy start --destination-container dst --destination-blob blobName --source-account-name srcA --source-account-key key --source-container srcC --source-blob blobName
+
 ## Extensions
 
 ### Resource-graph
