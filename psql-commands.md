@@ -35,6 +35,12 @@ postgresdb=# select version();
 postgresdb=# \s [filename]
 ```
 
+### list and switch database
+```
+postgresdb=# \l
+postgresdb=# \c dbName
+```
+
 ### list users
 ```
 postgresdb=# \du
