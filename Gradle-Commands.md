@@ -9,8 +9,9 @@ gradle clean build --parallel
 gradle build [-d/--debug] [-s/--stacktrace] [-S/--full-stacktrace] [--info] [-x/--exclude-task test]
 ```
 
-### Test, Refresh dependencies
+### Generate, test, refresh dependencies
 ```
+gradle -q dependencies
 gradle test --debug-jvm
 gradle clean build --refresh-dependencies
 ```
