@@ -1,17 +1,22 @@
-### Gradle Info
+### Gradle Info 
+In Windows, you may use gradlew
 ```
 gradle -v
 ```
 
-### Gradle Build with options like debug, (full) stack trace, info, exclude the test task, etc.
+### Gradle Build with options like parallel, refresh dependencies, debug, (full) stack trace, info, exclude the test task, etc.
 ```
-gradle clean build --parallel
+gradle clean build [--parallel] [--refresh-dependencies]
 gradle build [-d/--debug] [-s/--stacktrace] [-S/--full-stacktrace] [--info] [-x/--exclude-task test]
 ```
 
-### Generate, test, refresh dependencies
+### Generate dependency tree (with particular configuration) or Show insight on particular dependency
 ```
-gradle -q dependencies
+gradle -q dependencies [--configuration compileClasspath/runtimeClasspath]
+gradle -q dependencyInsight --dependency azure-core --configuration compileClasspath
+```
+
+### Test
+```
 gradle test --debug-jvm
-gradle clean build --refresh-dependencies
 ```
