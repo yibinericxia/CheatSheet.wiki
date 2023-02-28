@@ -63,6 +63,12 @@ Get ConfigMap within one namespace
 Check all (or one) ConfigMap information
 > kubectl describe cm [cmName] --namespace/-n namespaceName
 
+Get Helm Release within one namespace (for one pod)
+> kubectl get hr --namespace/-n namespaceName [podName]
+
+Check all (or one) Helm Release information
+> kubectl describe hr [podName] --namespace/-n namespaceName
+
 Show top pods (or the individual pod) with their resource monitoring metrics, such as cpu and memory usage 
 > kubectl top pod [podName] --namespace/-n namespaceName
 
