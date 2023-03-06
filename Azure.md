@@ -45,6 +45,13 @@ Health check (ignore errors)
 List repositories
 > az acr repository list -n registryName
 
+Show manifests/tags of a repository (with details order by time)
+> az acr repository show-manifests -n registryName --repository repoName [--detail]
+> az acr repository show-tags -n registryName --repository repoName [--detail] [--orderby time_desc]
+or use the following
+> az acr manifest list -r registryName -n imageName
+> az acr manifest list registryName.azurecr.io/imageName
+
 ### Azure Blob Storage
 List storage account keys in JSON (or in table)
 > az storage account keys list -n accountName [-o table]
