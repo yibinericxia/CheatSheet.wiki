@@ -103,6 +103,9 @@ Get a shell (or particularly Bash) to a running container
 
 ### More operations
 
+Deploy or rescale deployment to N
+> kubectl scale deploy podName -namespace/-n namespaceName --replicas=N
+
 Delete a particular pod
 > kubectl delete pod podName -namespace/-n namespaceName 
 
