@@ -22,8 +22,8 @@ List all the cloud account info
 If needed, subscribe with the id which can be found in the result from "az account list"
 > az account set --subscription/-s id
 
-Get a token to access Azure resources (such as database)
-> az account get-access-token --resource-type oss-rdbms/data-lake/media
+Get a token to access Azure resources (such as database) for the current account (or a specific subscription or tenant)
+> az account get-access-token [--resource-type oss-rdbms/data-lake/media] [--subscription/tenant xxxxxx]
 
 ### Azure Kubernetes Service (aks) related info
 Get Kubernetes cluster info, such as cluster name, resource group, location, etc.
