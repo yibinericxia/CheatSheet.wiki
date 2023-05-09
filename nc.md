@@ -16,3 +16,10 @@ Get server info with timeout
 ```
 nc -w 10 sentiworks.com 20-80
 ```
+
+### netstat : network status
+
+Display all network configuration and status
+```
+netstat -ano
+```
