@@ -1,7 +1,5 @@
-### Gradle Info 
-
+### Show Gradle daemons status or (all) tasks
 ```
-# show gradle daemons status or (all) tasks
 ./gradlew --status
 ./gradlew tasks [--all]
 ```
