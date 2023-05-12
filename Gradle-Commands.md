@@ -1,9 +1,9 @@
 ### Gradle Info 
 In Windows, you may use gradlew
 ```
-# show gradle daemons status or tasks
+# show gradle daemons status or (all) tasks
 gradle --status
-./gradlew tasks
+./gradlew tasks [--all]
 ```
 
 ### Gradle Build with options like parallel, refresh dependencies, debug, (full) stack trace, info, exclude the test task, etc.
