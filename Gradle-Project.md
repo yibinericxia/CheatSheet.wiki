@@ -12,3 +12,10 @@ gradle init
 ```
 gradle init --type java-application
 ```
+
+### Gradle Wrapper
+
+The Gradle Wrapper is preferred as it does not require Gradle to be installed, so ./gradlew can be invoked for build, run, etc.
+```
+gradle wrapper --gradle-version x.x.x
+```
