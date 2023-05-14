@@ -10,10 +10,10 @@
 ./gradlew build [-d/--debug] [-s/--stacktrace] [-S/--full-stacktrace] [--info] [-x/--exclude-task test]
 ```
 
-### Generate dependency tree (with particular configuration) or Show insight on particular dependency
+### Generate dependency tree (quietly with particular configuration) or Show insight on particular dependency
 ```
-./gradlew -q dependencies [--configuration compileClasspath/runtimeClasspath]
-./gradlew -q dependencyInsight --dependency azure-core --configuration compileClasspath
+./gradlew [-q] dependencies [--configuration compileClasspath/runtimeClasspath]
+./gradlew [-q] dependencyInsight --dependency azure-core --configuration compileClasspath
 ```
 
 ### Test
