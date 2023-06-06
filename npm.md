@@ -7,6 +7,8 @@ npm config edit [--global]
 ### Install (without saving to dependencies) a package and any packages it depends on (force to fetch remote resources)
 ```
 npm install [--no-save] [--force] [package1] [@scope/package2] 
+## update package1 version in package-lock.json/package.json
+npm install --package-lock-only package1[@version]
 ```
 
 ### Remove a package from node_modules (not from package.json or package-lock.json)
