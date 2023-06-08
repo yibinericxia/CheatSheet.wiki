@@ -74,6 +74,7 @@ Get all secrets (or one) within one namespace
 
 View all (or one) secret information
 > kubectl describe secret [secretName] --namespace/-n namespaceName -o jsonpath='{.data}'
+
 Decode the password, e.g. thePasswordString
 > echo 'thePasswordString' | base64 --decode
 
