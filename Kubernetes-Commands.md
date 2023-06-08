@@ -66,8 +66,16 @@ Check all (or one) ConfigMap information
 Get Helm Release within one namespace (for one pod)
 > kubectl get hr --namespace/-n namespaceName [podName]
 
-Check all (or one) Helm Release information
+View all (or one) Helm Release information
 > kubectl describe hr [podName] --namespace/-n namespaceName
+
+Get all secrets (or one) within one namespace 
+> kubectl get secret [secretName] --namespace/-n namespaceName 
+
+View all (or one) secret information
+> kubectl describe secret [secretName] --namespace/-n namespaceName -o jsonpath='{.data}'
+Decode the password, e.g. thePasswordString
+> echo 'thePasswordString' | base64 --decode
 
 Show top pods (or the individual pod) with their resource monitoring metrics, such as cpu and memory usage 
 > kubectl top pod [podName] --namespace/-n namespaceName
