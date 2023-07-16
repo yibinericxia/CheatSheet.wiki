@@ -4,6 +4,12 @@ npm config list/ls [-l] [--json]
 npm config edit [--global]
 ```
 
+### Show the peer dependencies, set the ignore peerDependencies to allow installation
+```
+npm info package1 peerDependencies
+npm config set legacy-peer-deps true
+```
+
 ### Install (without saving to dependencies) a package and any packages it depends on (force to fetch remote resources)
 ```
 npm install [--no-save] [--force] [package1] [@scope/package2] 
