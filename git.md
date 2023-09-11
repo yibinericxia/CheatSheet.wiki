@@ -25,7 +25,7 @@ git checkout -b newBranchName [anotherBranchName]
 git checkout path/to/the/file1 [path/to/the/file2]
 ```
 
-### Check out one file (or more) from the main/master instead of using the current
+### Check out one file (or more) from the main branch instead of using the current branch
 ```
 git checkout origin/main -- path/to/the/file1 [path/to/the/file2]
 ```
