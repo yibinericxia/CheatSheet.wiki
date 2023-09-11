@@ -25,6 +25,11 @@ git checkout -b newBranchName [anotherBranchName]
 git checkout path/to/the/file1 [path/to/the/file2]
 ```
 
+### Check out one file (or more) from the main/master instead of using the current
+```
+git checkout origin/main -- path/to/the/file1 [path/to/the/file2]
+```
+
 ### Display entire history of the file change
 ```
 git log --follow -p -- path/to/file
