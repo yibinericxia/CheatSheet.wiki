@@ -45,8 +45,10 @@ Check all (or one) servicee state
 Get deployment within one namespace
 > kubectl get deployment/deploy --namespace/-n namespaceName
 
-Get list of events by timestamp
-> kubectl get events --namespace/-n namespaceName --sort-by=metadata.creationTimestamp
+Get list of events by kind/serviceName and check details in one event
+> kubectl get events --namespace/-n namespaceName --field-selector involvedObject.kind=Pod[,involvedObject.name=podName]
+> kubectl get events --namespace/-n namespaceName --field-selector involvedObject.name=serviceName
+> kubectl describe eventObject --namespace/-n namespaceName
 
 Check all (or one) deployment info
 > kubectl describe deploy [deployName] --namespace/-n namespaceName
