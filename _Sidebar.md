@@ -26,6 +26,7 @@
 ### Kubernetes
 * [config](kubernetes-config)
 * [commands](kubernetes-commands)
+* [troubleshooting](kubernetes-troubleshooting)
 
 ### Clouds
 * [aws](aws)
