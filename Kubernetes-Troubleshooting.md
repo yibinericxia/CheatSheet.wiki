@@ -1,8 +1,6 @@
 ### ErrImagePull & ImagePullBackOff
-
-ErrImagePull is the status when Kubernetes tries to pull an image for a container but fails. ImagePullBackOff is a Kubernetes waiting status with a grace period of increased back-off for retrying to pull the image again.
+ErrImagePull is the status when Kubernetes tries to pull an image for a container but fails. ImagePullBackOff is a Kubernetes waiting status with a grace period of increased back-off for retrying to pull the image again. Pod has not started yet.
 
 ### CrashLoopBackOff
-
 a Kubernetes state representing a restart loop in a pod: a container in the pod is started, but crashes and is then restarted, over and over again. Depending restartPolicy, a container restarts with the delay of BackOff time
 
