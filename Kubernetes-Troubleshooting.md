@@ -4,3 +4,6 @@ ErrImagePull is the status when Kubernetes tries to pull an image for a containe
 ### CrashLoopBackOff
 a Kubernetes state representing a restart loop in a pod: a container in the pod is started, but crashes and is then restarted, over and over again. Depending restartPolicy, a container restarts with the delay of BackOff time
 
+### Release Reconciliation
+If the release reconciliation failed, we can use "kubectl get hr ..." to check if helm release upgrade retries exhausted and then check further for the details with "kubectl describe hr ..."
+
