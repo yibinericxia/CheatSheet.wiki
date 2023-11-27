@@ -54,6 +54,11 @@ git diff [--staged] [--check]
 ```
 git diff branch1 branch2 [path]
 ```
+### Show the difference between current and different commits
+```
+git diff HEAD[~1/2...]
+git diff HEAD[^/^^...]
+```
 
 ### Keep the change without commit and go back to the clean branch. List/show all stashed changes, or apply/drop a particular stash entry
 ```
