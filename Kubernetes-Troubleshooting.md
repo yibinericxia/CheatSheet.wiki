@@ -14,3 +14,9 @@ to check if helm release upgrade retries exhausted and then check further for th
 kubectl describe hr 
 ```
 
+We can also use 
+```
+kubectl get events -n myNamespaceName --field-selector involvedObject.name=myServiceName
+```
+to check whether there is any issues in the pod deployment.
+
