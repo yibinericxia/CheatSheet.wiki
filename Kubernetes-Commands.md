@@ -42,16 +42,12 @@ Get services for IP, ports, etc within one namespace (sorted by timestamp)
 Check all (or one) servicee state
 > kubectl describe svc [svcName] --namespace/-n namespaceName
 
-Get deployment within one namespace
-> kubectl get deployment/deploy --namespace/-n namespaceName
-
 Get list of events by kind/serviceName and check details in one event
 > kubectl get events --namespace/-n namespaceName --field-selector involvedObject.kind=Pod[,involvedObject.name=podName]
-> kubectl get events --namespace/-n namespaceName --field-selector involvedObject.name=serviceName
-> kubectl describe eventObject --namespace/-n namespaceName
 
-Check all (or one) deployment info
-> kubectl describe deploy [deployName] --namespace/-n namespaceName
+> kubectl get events --namespace/-n namespaceName --field-selector involvedObject.name=serviceName
+
+> kubectl describe eventObject --namespace/-n namespaceName
 
 Get ingresses within one namespace
 > kubectl get ingresses/ing --namespace/-n namespaceName
