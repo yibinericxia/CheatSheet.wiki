@@ -7,11 +7,11 @@ a Kubernetes state representing a restart loop in a pod: a container in the pod 
 ### Release Reconciliation
 If the release reconciliation failed, we can use 
 ```
-kubectl get hr 
+kubectl get hr [myServiceName]
 ```
 to check if helm release upgrade retries exhausted and then check further for the details with
 ```
-kubectl describe hr 
+kubectl describe hr [myServiceName]
 ```
 
 We can also use 
