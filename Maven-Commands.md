@@ -3,10 +3,20 @@
 mvn -v
 ```
 
-### Run a test phase (it will run all the preceding phases unless skipping such as -DskipTests) after clean 
+### Run a test phase (it will run all the preceding phases, such as validate & compile, after clean 
 ```
 mvn clean test
 mvn -s path/to/specific/settings-file -f path/to/specific/pom-file clean test
+```
+
+### Package (skip tests) is the phase after test
+```
+mvn [clean] package [-DskipTests]
+```
+
+### Verify is the phase between package and install for pre-release to ensure testing and format with the profile api-doc
+```
+mvn [clean] verify -P api-doc
 ```
 
 ### Install into the repository [after clean] [force to update snapshots on remote repositories] or use one particular profile with debug info
@@ -56,10 +66,6 @@ mvn dependency:resolve [-U -X]
 mvn dependency:purge-local-repository [-Dverbose -Dinclude:myorg.group.id -DresolutionFuzziness=groupId -Dexclude=myorg.myproject.myartifact]
 ```
 
-### Package (skip tests)
-```
-mvn [clean] package [-DskipTests]
-```
 ### Reference
 
 * https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html
