@@ -1,7 +1,8 @@
-### List, edit (local or global) configuration
+### List, edit (local or global) configuration, for example, configure to ignore the NTFS naming issue in Windows
 ```
 git config --list
 git config --edit [--local/--global]
+git config --global core.protectNTFS=false
 ```
 
 ### List all branches and rename the current local branch
