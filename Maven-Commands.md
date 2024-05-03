@@ -51,9 +51,9 @@ mvn spring-boot:run
 mvn exec:java
 ```
 
-### Create and show the dependency tree [with debug info and verbose info on version merge or omission]
+### Create and show the dependency tree [with debug info and verbose info on version merge or omission][on specific artifact]
 ```
-mvn dependency:tree [-X -Dverbose]
+mvn dependency:tree [-X -Dverbose] [path/to/artifact/artifact.pom]
 ```
 
 ### Resolve the dependencies [update snapshots with debug info]
