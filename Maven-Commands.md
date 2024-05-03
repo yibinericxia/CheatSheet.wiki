@@ -53,7 +53,7 @@ mvn exec:java
 
 ### Create and show the dependency tree [with debug info and verbose info on version merge or omission][on specific artifact]
 ```
-mvn dependency:tree [-X -Dverbose] [path/to/artifact/artifact.pom]
+mvn dependency:tree [-X -Dverbose] [-f path/to/artifact/the-artifact.pom]
 ```
 
 ### Resolve the dependencies [update snapshots with debug info]
