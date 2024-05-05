@@ -51,6 +51,11 @@ mvn spring-boot:run
 mvn exec:java
 ```
 
+### Fetch the dependent artifact and store it into the default maven repository [with package type]
+```
+mvn dependency:get -DgroupId=the.pkg.group.id -DartifactId=the.pkg.artifactId. -Dversion=the.pkg.version [-Dpackaging=jar]
+```
+
 ### Create and show the dependency tree [with debug info and verbose info on version merge or omission][on specific artifact]
 ```
 mvn dependency:tree [-X -Dverbose] [-f path/to/artifact/the-artifact.pom]
