@@ -118,3 +118,9 @@ Delete a particular pod
 
 Delete a particular ConfigMap
 > kubectl delete cm cmName -n namespaceName
+
+Edit deployment on image tag, etc.
+> kubectl edit deployment -n namespaceName deployName
+
+Edit ConfigMap on environment settings
+> kubectl edit cm -n namespaceName serviceCMName
