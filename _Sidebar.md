@@ -4,6 +4,7 @@
 * [nc](nc)
 * [npm](npm)
 * [wsl](wsl)
+* [keytool](keytool)
 
 ### Postgres 
 * [psql commands](psql-commands)
