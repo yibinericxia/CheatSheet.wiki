@@ -54,7 +54,7 @@ telnet mailserver.host.address 25
 
 Extract certificates from keystore
 ```
-openssl pkcs12 -nokeys -n 'path/to/cacerts' -out certificates.pem
+openssl pkcs12 -nokeys -in 'path/to/cacerts' -out certificates.pem
 ```
 
 ### traceroute
