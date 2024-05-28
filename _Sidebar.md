@@ -1,10 +1,10 @@
 ### Commands
-* [git](git)
 * [curl](curl)
+* [git](git)
+* [keytool](keytool)
 * [nc](nc)
 * [npm](npm)
 * [wsl](wsl)
-* [keytool](keytool)
 
 ### Postgres 
 * [psql commands](psql-commands)
