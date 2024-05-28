@@ -4,9 +4,9 @@ It is a utility tool which manages a keystore (database) of cryptographic keys, 
 
 ### View
 
-* View certificate
+* View certificate (in verbose)
 ```
-keytool -printcert -file path/to/filename.cer
+keytool -printcert -file path/to/filename.cer [-v]
 ```
 
 * View keystore
@@ -14,7 +14,12 @@ keytool -printcert -file path/to/filename.cer
 keytool -list -keystore 'path/to/cacerts' [-alias aliasName] [-storepass password]
 ```
 
-### Store certificate into keystore, use nexus certificate as an example
+### Import certificate into keystore, use nexus certificate as an example
+```
 keytool -import -alias nexusproca -file 'path/to/nexuspro.cer' -keystore 'path/to/JAVA_HOME/lib/security/cacerts'
+```
 
-
+### Generate key pair
+```
+keytool -genkeypair -alias myServer -keysize 1024 -keypass changeit -storepass changeit -keystore path/to/file.jks (or path/to/cacerts)
+```
