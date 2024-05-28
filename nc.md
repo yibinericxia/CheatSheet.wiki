@@ -23,3 +23,43 @@ Display all network configuration and status
 ```
 netstat -ano
 ```
+
+### dig
+
+Dig DNS (ip address only)
+```
+dig google.com [+short]
+```
+
+### whois
+
+Get domain related info, such as subnet info for IP verification
+```
+whois google.com
+```
+
+### telnet
+
+Check connection with url port
+```
+telnet gateway.company.com 443
+```
+
+Test email sending (with ehlo, mail from:, rcpt to:, data, quit, etc)
+```
+telnet mailserver.host.address 25
+```
+
+### openssl
+
+Extract certificates from keystore
+```
+openssl pkcs12 -nokeys -n 'path/to/cacerts' -out certificates.pem
+```
+
+### traceroute
+
+Trace each device
+```
+traceroute -I google.com
+```
