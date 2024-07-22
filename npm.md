@@ -39,9 +39,11 @@ npm unlink [/path/to/folder]
 npm rm [--global] [<package1>] [<package2>] 
 ```
 
-### Show the linked packages
+### Show the linked packages, all dependencies or one particular package dependency tree
 ```
 npm ls [--global] --link=true
+npm ls --all
+npm ls pkgName
 ```
 
 ### References:
