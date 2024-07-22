@@ -36,6 +36,11 @@ git checkout origin/main -- path/to/the/file1 [path/to/the/file2]
 git log --follow -p -- path/to/file
 ```
 
+### Show the particular commit by id
+```
+git show theCommitId [--no-patch]
+```
+
 ### Commit all changes or just some files
 ```
 git add . 
