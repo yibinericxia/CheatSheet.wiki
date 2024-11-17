@@ -67,13 +67,17 @@ Get Helm Release within one namespace (for one pod)
 View all (or one) Helm Release information
 > kubectl describe hr [podName] --namespace/-n namespaceName
 
-Get all secrets (or one) within one namespace 
-> kubectl get secret [secretName] --namespace/-n namespaceName 
+Get all secrets (or one) within one namespace (with detailed contents)
+> kubectl get secret [secretName] --namespace/-n namespaceName [-o jsonpath='{.data}']
 
 View all (or one) secret information
 > kubectl describe secret [secretName] --namespace/-n namespaceName -o jsonpath='{.data}'
 
-Decode the password, e.g. thePasswordString
+Create secret given in the command or from a file with the type of Opaque
+> kubectl create secret generic secretName --from-literal=secretName=secretvalue --namespace/-n namespaceName
+> kubectl create secret generic secretName --from-file=fileName --namespace/-n namespaceName
+
+Decode the password/secret, e.g. thePasswordString
 > echo 'thePasswordString' | base64 --decode
 
 Show top pods (or the individual pod) with their resource monitoring metrics, such as cpu and memory usage 
