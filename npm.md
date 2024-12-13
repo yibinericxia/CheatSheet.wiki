@@ -1,7 +1,18 @@
-### List or edit all the config settings (with the defaults and in json format)
+### Login and you can get auth token in .npmrc
+```
+npm login
+```
+
+### List or edit (all) the config settings (with the defaults and in json format)
 ```
 npm config list/ls [-l] [--json]
 npm config edit [--global]
+```
+
+### Set configuration, for example strict-ssl to false or registry to your nexus repository url
+```
+npm set strict-ssl false
+npm set registry https://your.nexus.repository.url
 ```
 
 ### Show the peer dependencies, set the ignore peerDependencies to allow installation
