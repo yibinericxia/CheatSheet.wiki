@@ -21,9 +21,10 @@ npm info package1 peerDependencies
 npm config set legacy-peer-deps true
 ```
 
-### Install (without saving to dependencies) a package and any packages it depends on (force to fetch remote resources)
+### Install (without saving to dependencies) a package and any packages it depends on (force to fetch remote resources), via your registry url instead of one in .npmrc
 ```
 npm install [--no-save] [--force] [package1] [@scope/package2] 
+npm install --registry=https://your.registry.url package
 ## update package1 version in package-lock.json/package.json
 npm install --package-lock-only package1[@version]
 ```
