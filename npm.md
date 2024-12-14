@@ -11,8 +11,8 @@ npm config edit [--global]
 
 ### Set configuration, for example strict-ssl to false or registry to your nexus repository url
 ```
-npm set strict-ssl false
-npm set registry https://your.nexus.repository.url
+npm config set strict-ssl=false
+npm config set registry=https://your.nexus.repository.url
 ```
 
 ### Show the peer dependencies, set the ignore peerDependencies to allow installation
