@@ -2,8 +2,9 @@
 
 ### Installation
 Install kubectl & kubelogin for Kubernetes access
-> az aks install-cli
-
+```
+az aks install-cli
+```
 ### General info on cloud and account
 Show the version of the installed azure-cli
 > az --version/-v
