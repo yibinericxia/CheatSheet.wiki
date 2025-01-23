@@ -1,6 +1,6 @@
 ### Login and you can get auth token in .npmrc
 ```
-npm login
+npm login [--registry your.registry]
 ```
 
 ### List or edit (all) the config settings (with the defaults and in json format)
@@ -19,6 +19,13 @@ npm config set registry=https://your.nexus.repository.url
 ```
 npm info package1 peerDependencies
 npm config set legacy-peer-deps true
+```
+
+### Inspect a package (versions or url to its tarball, even download pack tarball for further check)
+```
+npm view packageName [versions]
+npm view packageName dist.tarball
+npm pack packageName[@<version>]
 ```
 
 ### Install (without saving to dependencies) a package and any packages it depends on (force to fetch remote resources), via your registry url instead of one in .npmrc
