@@ -17,6 +17,11 @@ Get server info with timeout
 nc -w 10 sentiworks.com 20-80
 ```
 
+Send email using the specific email host and port number (with debugging), just like telnet
+```
+nc [-zv] $email-host $port
+```
+
 ### netstat : network status
 
 Display all network configuration and status
@@ -45,7 +50,7 @@ Check connection with url port
 telnet gateway.company.com 443
 ```
 
-Test email sending (with ehlo, mail from:, rcpt to:, data, quit, etc)
+Send email (with ehlo, mail from:, rcpt to:, data, subject, quit, etc)
 ```
 telnet mailserver.host.address 25
 ```
