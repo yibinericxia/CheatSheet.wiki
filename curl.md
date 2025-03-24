@@ -38,7 +38,7 @@ Include redirects
 curl -v -L ...
 ```
 
-### Piping with output parsing tools, such as jq, xmllint, grep, awk, sed, etc
+### Piping with output parsing tools, such as jq, xmllint, grep, awk, sed, pbcopy, etc
 ```
 curl -s endpoint | jq . | grep -i error
 curl -s -H 'Accept: application/xml' ... | xmllint - format - [xpath ...]
