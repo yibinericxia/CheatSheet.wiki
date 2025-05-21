@@ -67,6 +67,10 @@ Get Helm Release within one namespace (for one pod)
 View all (or one) Helm Release information
 > kubectl describe hr [podName] --namespace/-n namespaceName
 
+View cron jobs and jobs
+> kubectl get cronjob --namespace/-n namespaceName
+> kubectl get jobs --namespace/-n namespaceName
+
 Get all secrets (or one) within one namespace (with detailed contents)
 > kubectl get secret [secretName] --namespace/-n namespaceName [-o jsonpath='{.data}']
 
