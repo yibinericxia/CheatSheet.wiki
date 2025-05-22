@@ -72,6 +72,10 @@ az acr manifest list registryName.azurecr.io/imageName
 ```
 
 ### Azure Blob Storage
+
+List storage accounts in JSON (or in table)
+> az storage account list [-o table]
+
 List storage account keys in JSON (or in table)
 > az storage account keys list -n accountName [-o table]
 
