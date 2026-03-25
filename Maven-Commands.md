@@ -58,7 +58,7 @@ mvn dependency:get -DgroupId=the.pkg.group.id -DartifactId=the.pkg.artifactId. -
 
 ### Create and show the dependency tree [with debug info and verbose info on version merge or omission][on specific artifact]
 ```
-mvn dependency:tree [-X -Dverbose] [-f path/to/artifact/the-artifact.pom]
+mvn dependency:tree [-X -Dverbose] [-f path/to/artifact/the-artifact.pom] [-Dincludes=org.apache.commons:commons-lang3]
 ```
 
 ### Resolve the dependencies [update snapshots with debug info]
