@@ -65,6 +65,10 @@ npm ls --all
 npm ls pkgName
 ```
 
+### Show vulnerabilities and fixes
+```
+npm audit --json
+```
 ### References:
 
 * cross-env : https://www.npmjs.com/package/cross-env
