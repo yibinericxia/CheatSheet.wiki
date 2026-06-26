@@ -4,7 +4,6 @@
 ```
 mongosh
 ```
-
 or
 ```
 mongosh mongodb --eval "show dbs"
