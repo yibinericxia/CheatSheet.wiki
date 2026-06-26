@@ -25,6 +25,7 @@ Install
 ```
 brew install podman-desktop
 ```
+Its related directory is ~/.config/containers/
 
 ### Reference:
 * https://docs.docker.com/reference
