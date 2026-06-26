@@ -1,4 +1,4 @@
-### Pull its latest image or its the community version
+### Pull its latest image or its community version
 ```
 docker pull mongo:latest
 docker pull mongodb/mongodb-community-server:latest
