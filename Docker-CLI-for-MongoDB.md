@@ -1,0 +1,14 @@
+### Pull its latest image of the community version
+```
+docker pull mongodb/mongodb-community-server:latest
+```
+
+### Run
+```
+docker run -d --name mongodb \
+  -v /path/to/local/volume:/data/db \
+  -p 27017:27017 \
+  mongodb/mongodb-community-server:latest
+```
+
+
