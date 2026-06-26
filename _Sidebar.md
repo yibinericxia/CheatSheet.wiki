@@ -7,13 +7,15 @@
 * [wsl](wsl)
 
 ### Postgres 
+* [Docker CLI](docker-cli-for-postgres)
+* [client tools](postgres-client-tools)
 * [psql commands](psql-commands)
 * [pg_dump & pg_restore](pg_dump-and-pg_restore)
-* [Docker CLI](docker-cli-for-postgres)
 
 ### MongoDB
-* [commands](mongodb-commands)
 * [Docker CLI](docker-cli-for-mongodb)
+* [client tools](mongodb-client-tools)
+* [commands](mongodb-commands)
 
 ### Maven
 * [project](maven-project)
