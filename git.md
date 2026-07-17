@@ -31,6 +31,13 @@ git checkout path/to/the/file1 [path/to/the/file2]
 git checkout origin/main -- path/to/the/file1 [path/to/the/file2]
 ```
 
+### Check out to a specific commit, and go back or save it to a new branch
+```
+git checkout theCommitHash
+git checkout thePreviousBranch
+[git switch -c newBranch]
+```
+
 ### Display entire history of the file change
 ```
 git log --follow -p -- path/to/file
