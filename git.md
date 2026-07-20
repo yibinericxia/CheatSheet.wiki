@@ -31,7 +31,7 @@ git checkout path/to/the/file1 [path/to/the/file2]
 git checkout origin/main -- path/to/the/file1 [path/to/the/file2]
 ```
 
-### Check out to a specific commit, and go back or save it to a new branch
+### Check out to a specific commit, and go back (or save it to a new branch)
 ```
 git checkout theCommitHash
 git checkout thePreviousBranch
