@@ -1,6 +1,7 @@
 ### Commands
 * [curl](curl)
 * [git](git)
+* [jq](jq)
 * [keytool](keytool)
 * [nc](nc)
 * [npm](npm)
