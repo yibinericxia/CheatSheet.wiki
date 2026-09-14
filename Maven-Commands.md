@@ -61,8 +61,9 @@ mvn dependency:get -DgroupId=the.pkg.group.id -DartifactId=the.pkg.artifactId. -
 mvn dependency:tree [-X -Dverbose] [-f path/to/artifact/the-artifact.pom] [-Dincludes=org.apache.commons:commons-lang3]
 ```
 
-### Resolve the dependencies [update snapshots with debug info]
+### Analyze and Resolve the dependencies [update snapshots with debug info]
 ```
+mvn dependency:analyze
 mvn dependency:resolve [-U -X]
 ```
 
