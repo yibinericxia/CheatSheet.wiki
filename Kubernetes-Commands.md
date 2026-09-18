@@ -133,3 +133,9 @@ Edit deployment on image tag, etc.
 
 Edit ConfigMap on environment settings
 > kubectl edit cm -n namespaceName serviceCMName
+
+Inspect and manage resources using rollout
+> kubectl rollout history deployment/deploymentName -n namespace
+> kubectl rollout history deployment/deploymentName -n namespace --revision=xx
+> kubectl rollout restart deployment/deploymentName
+> kubectl rollout resume deployment/deploymentName
