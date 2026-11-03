@@ -96,6 +96,15 @@ Get the API resources with their short name, version, namespaced status, kind, e
 Get pod container logs (streaming) within one namespace
 > kubectl logs [-f] podName [-c containerName] --namespace/-n namespaceName
 
+### Kong Plugin
+
+Get all Kong plugins
+> kubectl get kongplugins -A
+
+Get cluster scoped Kong Ingress Controller Gateway Plugin configurations, such as rate limit, request size, etc.
+> kubectl get kongclusterplugin [pluginName] [-o yaml/json]
+> kubectl describe kongclusterplugin [pluginName] 
+
 ### Copy files/directories from or to container
 
 Copy from src to dest (format for container file is namespaceName/podName:/path/to/file)
