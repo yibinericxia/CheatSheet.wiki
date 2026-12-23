@@ -95,6 +95,14 @@ git restore [--source commit#] filename
 ```
 git fetch branchName
 git merge
+
+# for conflict in a file in the current (eg. dev) with another branch (eg. main)
+git fetch origin
+git merge origin/main
+
+git checkout --theirs -- theFileName
+git add theFileName
+git commit
 ```
 
 ### Merge code from the branch under a specific folder
